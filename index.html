@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCraft - Modern Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <span class="logo-text">EduCraft</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#course-details" class="nav-link">Course Details</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" class="nav-link cta-btn">Get Started</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Trusted by 50,000+ Students</span>
+                </div>
+                <h1 class="hero-title">
+                    Master Every Subject with
+                    <span class="gradient-text">Interactive Learning</span>
+                </h1>
+                <p class="hero-description">
+                    Experience education like never before with our innovative approach to Physics, Mathematics, English, and more. Join thousands of successful learners today.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <span>Start Learning</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Subjects</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Lessons</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Students</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cards">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-calculator"></i>
+                        <span>Mathematics</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-atom"></i>
+                        <span>Physics</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-language"></i>
+                        <span>English</span>
+                    </div>
+                    <div class="floating-card card-4">
+                        <i class="fas fa-flask"></i>
+                        <span>Chemistry</span>
+                    </div>
+                </div>
+                <div class="hero-shape"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Popular Courses</span>
+                <h2 class="section-title">Choose Your Learning Path</h2>
+                <p class="section-description">Explore our comprehensive curriculum designed by industry experts</p>
+            </div>
+            
+            <div class="course-filters">
+                <button class="filter-btn active" data-filter="all">All Courses</button>
+                <button class="filter-btn" data-filter="math">Mathematics</button>
+                <button class="filter-btn" data-filter="physics">Physics</button>
+                <button class="filter-btn" data-filter="english">English</button>
+                <button class="filter-btn" data-filter="science">Science</button>
+            </div>
+
+            <div class="courses-grid">
+                <div class="course-card" data-category="math">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Advanced Mathematics" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">Beginner</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Advanced Mathematics</h3>
+                        <p class="course-description">Master calculus, algebra, and geometry with interactive problem-solving techniques.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>2.1k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$49</span>
+                                <span class="original-price">$79</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="physics">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1636466497217-26a8cbeaf0aa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80" alt="Modern Physics" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">Intermediate</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Modern Physics</h3>
+                        <p class="course-description">Explore quantum mechanics, relativity, and particle physics with virtual experiments.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>1.8k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$59</span>
+                                <span class="original-price">$89</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="english">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2086&q=80" alt="Academic English" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">All Levels</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Academic English</h3>
+                        <p class="course-description">Enhance your writing, speaking, and critical thinking skills for academic success.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>3.2k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$39</span>
+                                <span class="original-price">$69</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="science">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Chemistry Fundamentals" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">Beginner</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Chemistry Fundamentals</h3>
+                        <p class="course-description">Learn organic and inorganic chemistry through interactive lab simulations.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>1.5k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$45</span>
+                                <span class="original-price">$75</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="math">
+                    <div class="course-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1719508640641-6ce96cf573c1?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvYmFiaWxpdHl8ZW58MHx8MHx8fDA%3D" alt="Statistics & Probability" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">Advanced</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Statistics & Probability</h3>
+                        <p class="course-description">Master statistical analysis and probability theory for data science applications.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>2.5k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$65</span>
+                                <span class="original-price">$95</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" data-category="physics">
+                    <div class="course-image">
+                        <img src="https://jmi.vecospace.com/uploads/17430669741728749141049.png" alt="Electromagnetic Theory" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                        <div class="course-badge">Intermediate</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-title">Electromagnetic Theory</h3>
+                        <p class="course-description">Understand electromagnetic fields, waves, and their applications in modern technology.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                            <div class="course-students">
+                                <i class="fas fa-users"></i>
+                                <span>1.2k students</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <div class="course-price">
+                                <span class="current-price">$55</span>
+                                <span class="original-price">$85</span>
+                            </div>
+                            <button class="enroll-btn">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details Section -->
+    <section id="course-details" class="course-details">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Course Spotlight</span>
+                <h2 class="section-title">Featured Course Deep Dive</h2>
+                <p class="section-description">Explore what makes our courses exceptional with detailed curriculum breakdown</p>
+            </div>
+            
+            <div class="course-showcase">
+                <div class="course-showcase-content">
+                    <div class="course-showcase-info">
+                        <div class="course-showcase-header">
+                            <div class="course-showcase-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <div class="course-showcase-meta">
+                                <h3 class="course-showcase-title">Modern Physics Mastery</h3>
+                                <div class="course-showcase-badges">
+                                    <span class="badge badge-level">Intermediate</span>
+                                    <span class="badge badge-duration">12 Weeks</span>
+                                    <span class="badge badge-certificate">Certified</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <p class="course-showcase-description">
+                            Dive deep into the fascinating world of modern physics, from quantum mechanics to relativity theory. This comprehensive course combines theoretical knowledge with practical applications and virtual experiments, designed to transform your understanding of the universe's fundamental principles.
+                            
+                            <br><br>Explore the revolutionary concepts that have shaped our modern understanding of reality, from the bizarre behavior of subatomic particles to the mind-bending effects of space and time. Through interactive simulations, virtual laboratory experiments, and real-world problem-solving scenarios, you'll master the mathematical frameworks and conceptual foundations that underpin today's most advanced technologies.
+                        
+                        </p>
+                        
+                        <div class="course-highlights">
+                            <h4>What You'll Learn</h4>
+                            <ul class="highlights-list">
+                                <li><i class="fas fa-check"></i>Quantum Mechanics Fundamentals</li>
+                                <li><i class="fas fa-check"></i>Special & General Relativity</li>
+                                <li><i class="fas fa-check"></i>Particle Physics Basics</li>
+                                <li><i class="fas fa-check"></i>Modern Applications</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="course-instructor">
+                            <div class="instructor-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="instructor-info">
+                                <h5>Dr. Sarah Johnson</h5>
+                                <p>PhD in Theoretical Physics, MIT</p>
+                            </div>
+                        </div>
+                        
+                        <div class="course-showcase-footer">
+                            <div class="course-pricing">
+                                <span class="price-current">$79</span>
+                                <span class="price-original">$129</span>
+                                <span class="price-save">Save 39%</span>
+                            </div>
+                            <button class="btn-primary course-enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="course-curriculum">
+                        <h4>Course Curriculum</h4>
+                        <div class="curriculum-modules">
+                            <div class="module-item">
+                                <div class="module-header">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span class="module-title">Module 1: Quantum Foundations</span>
+                                    <span class="module-duration">3 hours</span>
+                                </div>
+                                <ul class="module-lessons">
+                                    <li>Introduction to Quantum Theory</li>
+                                    <li>Wave-Particle Duality</li>
+                                    <li>Heisenberg Uncertainty Principle</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="module-item">
+                                <div class="module-header">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span class="module-title">Module 2: Relativity Theory</span>
+                                    <span class="module-duration">4 hours</span>
+                                </div>
+                                <ul class="module-lessons">
+                                    <li>Special Relativity Basics</li>
+                                    <li>Time Dilation & Length Contraction</li>
+                                    <li>General Relativity Introduction</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="module-item">
+                                <div class="module-header">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span class="module-title">Module 3: Particle Physics</span>
+                                    <span class="module-duration">3.5 hours</span>
+                                </div>
+                                <ul class="module-lessons">
+                                    <li>Standard Model Overview</li>
+                                    <li>Elementary Particles</li>
+                                    <li>Forces and Interactions</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="module-item">
+                                <div class="module-header">
+                                    <i class="fas fa-play-circle"></i>
+                                    <span class="module-title">Module 4: Modern Applications</span>
+                                    <span class="module-duration">2.5 hours</span>
+                                </div>
+                                <ul class="module-lessons">
+                                    <li>Quantum Computing Basics</li>
+                                    <li>Medical Physics Applications</li>
+                                    <li>Future Technologies</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="curriculum-stats">
+                            <div class="stat-item">
+                                <i class="fas fa-video"></i>
+                                <span>24 Video Lectures</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-flask"></i>
+                                <span>8 Virtual Labs</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-clipboard-check"></i>
+                                <span>12 Assignments</span>
+                            </div>
+                            <div class="stat-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Final Project</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-content">
+                <div class="features-text">
+                    <span class="section-subtitle">Why Choose EduCraft</span>
+                    <h2 class="section-title">Learn Smarter, Not Harder</h2>
+                    <p class="section-description">Our innovative platform combines cutting-edge technology with proven teaching methods.</p>
+                    
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>AI-Powered Learning</h4>
+                                <p>Personalized learning paths adapted to your pace and style.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-vr-cardboard"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Virtual Labs</h4>
+                                <p>Conduct experiments in our immersive virtual laboratory.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-users-cog"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>Expert Mentorship</h4>
+                                <p>Get guidance from industry professionals and PhD holders.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="features-visual">
+                    <div class="feature-card">
+                        <div class="feature-card-header">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Progress Tracking</span>
+                        </div>
+                        <div class="progress-bars">
+                            <div class="progress-item">
+                                <span>Mathematics</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span>Physics</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 70%"></div>
+                                </div>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-item">
+                                <span>Chemistry</span>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 92%"></div>
+                                </div>
+                                <span>92%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-subtitle">About EduCraft</span>
+                    <h2 class="section-title">Revolutionizing Education Through Innovation</h2>
+                    <p class="section-description">
+                        Founded by educators and technologists, EduCraft bridges the gap between traditional learning and modern digital experiences. Our mission is to make quality education accessible, engaging, and effective for students worldwide.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Award Winning</h4>
+                                <p>Recognized by Global Education Awards 2023</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-stat">
+                            <div class="stat-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="stat-info">
+                                <h4>Global Reach</h4>
+                                <p>Students from 150+ countries trust our platform</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary">Learn More About Us</button>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="Interactive Learning" style="width: 100%; height: 400px; object-fit: cover; border-radius: 16px;">
+                        <div class="floating-elements">
+                            <div class="floating-element element-1">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="floating-element element-2">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="floating-element element-3">
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Latest Insights</span>
+                <h2 class="section-title">Educational Blog & News</h2>
+                <p class="section-description">Stay updated with the latest in education, science, and learning techniques</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card featured-post">
+                    <div class="blog-image">
+                        <div class="blog-category">Featured</div>
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2032&q=80" alt="AI in Education">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 8, 2025</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">The Future of AI in Education: Personalized Learning Paths</h3>
+                        <p class="blog-excerpt">
+                            Discover how artificial intelligence is revolutionizing education by creating personalized learning experiences that adapt to each student's unique pace, interests, and learning style. Through intelligent algorithms and real-time data analysis, AI identifies individual strengths and areas for improvement.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Dr. Emily Chen</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Physics</div>
+                        <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Quantum Computing" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 5, 2025</span>
+                            <span class="blog-read-time">7 min read</span>
+                        </div>
+                        <h3 class="blog-title">Quantum Computing: From Theory to Practical Applications</h3>
+                        <p class="blog-excerpt">
+                            Explore the fascinating world of quantum computing and understand how quantum principles are being applied to solve real-world problems.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Prof. Michael Rodriguez</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Mathematics</div>
+                        <img src="https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Mathematical Thinking" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 3, 2025</span>
+                            <span class="blog-read-time">4 min read</span>
+                        </div>
+                        <h3 class="blog-title">Mathematical Thinking: Problem-Solving Strategies</h3>
+                        <p class="blog-excerpt">
+                            Learn effective problem-solving techniques that will help you approach mathematical challenges with confidence and creativity.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Dr. Sarah Thompson</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Study Tips</div>
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Study Techniques" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">August 1, 2025</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3 class="blog-title">Effective Study Techniques for Visual Learners</h3>
+                        <p class="blog-excerpt">
+                            Discover proven study methods specifically designed for visual learners, including mind mapping, infographics, and visual memory techniques.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Jessica Park</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">English</div>
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" alt="Academic Writing" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">July 29, 2025</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">Mastering Academic Writing: Tips for Clear Communication</h3>
+                        <p class="blog-excerpt">
+                            Improve your academic writing skills with these essential tips for structure, clarity, and persuasive argumentation in essays and research papers.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Prof. David Wilson</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Chemistry</div>
+                        <img src="https://images.unsplash.com/photo-1603126857599-f6e157fa2fe6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Green Chemistry" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">July 27, 2025</span>
+                            <span class="blog-read-time">8 min read</span>
+                        </div>
+                        <h3 class="blog-title">Green Chemistry: Sustainable Solutions for the Future</h3>
+                        <p class="blog-excerpt">
+                            Learn about green chemistry principles and how chemists are developing environmentally friendly processes and materials for a sustainable future. Explore innovative techniques that minimize waste, reduce energy consumption                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Dr. Lisa Anderson</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Technology</div>
+                        <img src="https://miro.medium.com/v2/resize:fit:1400/1*U8ax8xruWVzCULQ1_15mOA.jpeg" alt="Virtual Reality in Education" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">July 25, 2025</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3 class="blog-title">Virtual Reality: Transforming Education Through Immersive Learning</h3>
+                        <p class="blog-excerpt">
+                            Discover how VR technology is revolutionizing education by creating immersive learning environments that enhance understanding and retention across all subjects.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Prof. David Kim</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <div class="blog-category">Psychology</div>
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2131&q=80" alt="Memory and Learning" style="width: 100%; height: 200px; object-fit: cover; border-radius: 12px;">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-date">July 22, 2025</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3 class="blog-title">The Science of Memory: How to Optimize Your Learning Process</h3>
+                        <p class="blog-excerpt">
+                            Explore evidence-based memory techniques and cognitive strategies that can dramatically improve your ability to learn, retain, and recall information effectively. Discover how methods such as spaced repetition and active recall.
+                        </p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <span class="author-name">Dr. Maria Santos</span>
+                            </div>
+                            <a href="#" class="read-more-btn">Read More</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <button class="btn-primary">View All Articles</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Ready to Start Your Learning Journey?</h2>
+                <p class="section-description">Have questions? We're here to help you succeed.</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email Us</h4>
+                            <p>hello@educraft.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Visit Us</h4>
+                            <p>123 Education Street, Learning City, LC 12345</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Full Name</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email Address</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="subject" name="subject" required>
+                            <option value="subject" disabled selected>Select Subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="courses">Course Information</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="partnership">Partnership</option>
+                        </select>
+                        <label for="subject">Subject</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <span class="logo-text">EduCraft</span>
+                    </div>
+                    <p>Transforming education through innovative technology and expert instruction. Join thousands of successful learners worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Courses</h4>
+                    <ul>
+                        <li><a href="#">Mathematics</a></li>
+                        <li><a href="#">Physics</a></li>
+                        <li><a href="#">Chemistry</a></li>
+                        <li><a href="#">English</a></li>
+                        <li><a href="#">Biology</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Partnerships</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 EduCraft. All rights reserved. Made with ❤️ for learners worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
